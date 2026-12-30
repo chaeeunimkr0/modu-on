@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>모두on: 창업지원사업 운영 지원 툴</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="참여자 60명의 활동자금, 멘토링, 제출물을 기준과 대조해 오늘 연락할 사람부터 보여 주는 운영 지원 툴. 가상 데이터로 만든 개인 시제품입니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#dfe8f7">
+<meta property="og:type" content="website">
+<meta property="og:title" content="모두on, 빠짐없이 마감 전에">
+<meta property="og:description" content="창업지원사업 운영 담당자를 위한 운영 지원 툴 시제품. 가상 데이터로 직접 써 볼 수 있습니다.">
+<!-- 카카오톡 미리보기 그림을 넣으려면 아래 줄의 주소를 본인 주소로 바꾸고 주석을 푸세요.
+<meta property="og:image" content="https://아이디.github.io/modu-on/assets/img/share.png">
+-->
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="preload" as="image" href="assets/film/today.webp">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<div class="hero">
+  <header class="top">
+    <a class="mark" href="index.html" aria-label="모두on 처음 화면"><svg viewBox="0 0 36 21" aria-hidden="true"><rect width="36" height="21" rx="10.500" fill="var(--on)"/><circle cx="25.500" cy="10.500" r="7.500" fill="var(--lamp)"/></svg>모두on</a>
+    <nav aria-label="이 페이지의 내용">
+      <a href="#maker">만든 이유</a>
+    </nav>
+    <p class="tag">비공식 개인 시제품, 가상 데이터</p>
+  </header>
+
+  <main id="main">
+    <section class="lead" aria-labelledby="h">
+      <h1 id="h">빠짐없이, <br class="wide">마감 전에</h1>
+      <figure class="film" id="film" data-speed="2">
+        <canvas width="1200" height="675" role="img" aria-label="모두on 시연 영상. 사전승인이 빠진 지출을 찾아 요청 글을 보내고, 다시 점검해 꺼진 스위치를 모두 켜는 과정입니다. 소리는 없습니다."></canvas>
+        <div class="film-foot"><i class="film-line" aria-hidden="true"><b id="film-bar"></b></i><button type="button" id="film-btn"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-pause" d="M4 2.500h3v11H4zM9 2.500h3v11H9z"/><path class="i-play" d="M4 2.200v11.600L13.500 8z"/></svg><span>멈추기</span></button></div>
+      </figure>
+      <div class="words">
+        <p class="intro">모두on은 「모두의 창업」 멘토기관 담당자를 위해 만든 운영 지원 툴입니다.</p>
+        <p class="sub">참여자 60명의 활동자금, 멘토링, 제출물을 기준과 하나씩 대조해 오늘 연락할 사람부터 보여 줍니다. 1라운드 활동자금을 쓰는 시기를 가정했습니다.</p>
+        <a class="start" id="start" href="desk.html#tour"><span class="knob" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8.200 5.300v13.400a1 1 0 0 0 1.530.850l10.600-6.700a1 1 0 0 0 0-1.700L9.730 4.450a1 1 0 0 0-1.530.850z"/></svg></span><span class="say">60초 시연 보기</span></a>
+        <p class="skip-demo"><a href="desk.html">시연 없이 바로 써 보기</a></p>
+      </div>
+    </section>
+  </main>
+  <noscript><p class="nojs">이 시제품은 자바스크립트를 켜야 움직입니다.</p></noscript>
+</div>
+
+<section class="band" id="maker" aria-labelledby="maker-h">
+  <h2 id="maker-h">서류 한 장 때문에 기회를 놓치지 않도록</h2>
+  <div class="maker">
+    <div class="story">
+      <p>좋은 아이디어가 있어도 서류 한 장이 빠지면 다음 기회를 놓칠 수 있습니다. 모두on은 빠진 서류와 증빙을 마감 전에 찾아, 담당자가 먼저 연락할 수 있게 돕습니다.</p>
+      <p>참여자마다 스위치가 하나씩 있습니다. 이상이 없으면 켜지고, 챙겨야 할 일이 있으면 꺼집니다. 60명 모두 켜진 채로 마감을 맞는 것, 그래서 이름이 '모두on'입니다.</p>
+      <p class="key"><span><span class="sw one on" aria-hidden="true"><span class="track"></span></span>켜짐, 이상 없음</span><span><span class="sw one off" aria-hidden="true"><span class="track"></span></span>꺼짐, 확인 필요</span></p>
+    </div>
+    <dl class="seats">
+      <div><dt>지원사업을 직접 찾아봤습니다</dt><dd>IT 스타트업에서 정부지원사업 공고를 찾고 신청 요건을 풀어 썼습니다. 참여자가 어디에서 막히는지 그때 배웠습니다.</dd></div>
+      <div><dt>교육과 행사를 운영했습니다</dt><dd>창업 교육과 행사를 운영하고 지출 증빙과 정산자료를 정리했습니다. 정산은 마지막에 하는 일이 아니라 결제하는 순간 정해지는 일이라는 것을 배웠습니다.</dd></div>
+      <div><dt>핀테크 산업을 조사했습니다</dt><dd>핀테크 기업에서 국내외 산업을 조사했습니다. 시연에 나오는 60팀의 아이템도 모두 금융과 닿아 있습니다.</dd></div>
+    </dl>
+  </div>
+  <p class="contact" id="contact" hidden></p>
+</section>
+
+<section class="about" aria-label="만든 방법과 참고 자료">
+  <details class="more"><summary>만든 방법과 참고 자료 보기</summary><div class="notes">
+    <div>
+      <h3>AI와 만든 방법</h3>
+      <ul class="plain">
+        <li>업무 흐름과 점검할 기준, 화면의 순서를 먼저 정하고 코드는 AI와 함께 썼습니다.</li>
+        <li>실수를 일부러 심은 가상 데이터를 만들어, 심은 것만 정확히 찾는지 자동으로 시험했습니다.</li>
+        <li>금액 판단과 참여자 평가는 AI에게 맡기지 않았습니다.</li>
+        <li>사업계획서 필수 항목과 멘토링 보고서 서명 점검은 시연을 위해 정한 기준입니다.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>참고한 자료</h3>
+      <ul class="plain src">
+        <li><a href="https://www.knuh.ac.kr/weblink/download/viewer/1788418418979/index.html">2차 통합 모집공고</a> (중소벤처기업부, 2026.8.20)</li>
+        <li><a href="https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=86&amp;bcIdx=1070499">2차 추진계획 발표</a> (중소벤처기업부, 2026.8.13)</li>
+        <li><a href="https://www.marketpilot.it/guide/modoo-startup/activity-fund">2기 활동자금 기준 해설</a> (마켓파일럿)</li>
+        <li><a href="https://brunch.co.kr/@younsubjung/66">2기 활동자금 기준 해설</a> (브런치)</li>
+        <li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148977655">2027년 확대 계획</a> (정책브리핑, 2026.12.10)</li>
+        <li><a href="https://view.asiae.co.kr/article/2026122117282296686">2027년 멘토기관 개편</a> (아시아경제, 2026.12.21)</li>
+      </ul>
+    </div>
+  </div></details>
+</section>
+
+<footer class="foot">
+  <p><b>모두on은 임채은이 개인 포트폴리오로 만든 비공식 시제품입니다.</b> 중소벤처기업부, 창업진흥원, 「모두의 창업」 멘토기관과 관계가 없습니다. 본 사이트의 팀명, 아이템, 금액, 일자는 시연을 위해 구성한 가상의 정보이며, 실제 기업·기관·개인과 관련이 없습니다. 일정은 접속일을 기준으로 표시됩니다.</p>
+  <p class="row"><a href="desk.html#tour">60초 시연 보기</a><a href="desk.html">바로 써 보기</a></p>
+</footer>
+
+<script src="config.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/home.js"></script>
+<script src="assets/js/film.js"></script>
+</body>
+</html>
